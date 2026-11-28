@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vesselkit"
+version = "0.1.0"
+description = "Synthetic vessel phantoms and Hessian-based vesselness filters (Frangi, Sato, Meijering)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Maroua Cerine Chelabi"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "scikit-image"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+
+[tool.setuptools]
+packages = ["vesselkit"]
