@@ -9,8 +9,6 @@
 ![tests](https://img.shields.io/badge/tests-7%20passing-f7a1c4?style=flat-square)
 ![license](https://img.shields.io/badge/license-MIT-b388eb?style=flat-square)
 
-<img src="figures/comparison_2d.png" width="100%"/>
-
 </div>
 
 ## 🌸 Why
@@ -34,8 +32,6 @@ Produced by `python examples/demo.py` (seed 8, σ ∈ {1, 2, 3, 4} in 2D, {1, 2,
 *Best Dice* is the Dice score at the best global threshold, so it is an upper
 bound for a simple thresholding pipeline. Frangi's vesselness drops at
 bifurcations and on thick vessels, which explains its lower Dice here.
-
-<div align="center"><img src="figures/mip_3d.png" width="80%"/></div>
 
 ## 💻 Usage
 
